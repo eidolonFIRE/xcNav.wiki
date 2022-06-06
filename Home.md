@@ -14,7 +14,7 @@ Excluded features will not influence design.
   - Flight instruments (speed / alt)
   - Way-Point Navigation
   - Map tiles
-- Flight planning (way-point setup)
+- Flight planning (waypoint setup)
   - In flight editing
   - In field editing
 - Face-to-screen time minimized (avoiding task saturation)
@@ -24,7 +24,6 @@ Excluded features will not influence design.
   - Communications
   - Flight plan sharing
   - Shared live locations
-- Alleviate emergency situations
 
 
 ## Extra (nice to have):
@@ -44,6 +43,7 @@ Excluded features will not influence design.
 
 
 ## Excluded (will not have):
-- Support peripheral UI devices (smart watches, PDAs, garmin, etc)
+- "Life saving device". Not meant to replace Garmin inReach
+- Support devices other than Android / iOS
 - Social media features
 - Retain sensitive personal data
